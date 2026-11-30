@@ -2,9 +2,9 @@ cask "dialcatz" do
   arch arm: "arm64", intel: "x64"
 
   # filled in by scripts/bump.sh from the release on GitHub (Apple silicon and Intel DMGs)
-  version "1.2.46"
-  sha256 arm:   "cf1074afb184d9e0c19a70e048accd41eacaff44ae412c29a7af249686dd9a2b",
-         intel: "cd5bc23d7542ac71422018fc36f5a893abab2b50d0c3fa8f18beadf493d974e4"
+  version "1.2.47"
+  sha256 arm:   "da5a6ca8ae26ae5a069c0154ec6a04ae1c952b837c0ea16165161bd7d2f8891a",
+         intel: "746684ac3e6e49ba42bc3d64bb4fd0f8fefc0bfc1f502707e826affa25adb9de"
 
   # through catzoid.com's counted redirect (Catzoid admin → Downloads → Homebrew): it answers with a 302 to this
   # version's DMG on the GitHub release, and Homebrew checks the sha256 above on what it gets
