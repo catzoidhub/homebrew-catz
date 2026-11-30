@@ -3,8 +3,8 @@ cask "dbcatz" do
 
   # filled in by scripts/bump.sh from the release on GitHub (Apple silicon and Intel DMGs)
   version "1.2.38"
-  sha256 arm:   "36a0320922dc92f1f9e9f2120097bb84a5e4299cd87409d789d5c106886b1db9",
-         intel: "d274dd7cfb926d7027636c59ca09dc9b141c2d84d07cc0c666edf44a00d509b7"
+  sha256 arm:   "c09874ed609808f9e22333cec2d4739f0e512ef312ba1bdd095af9e8d78f9f03",
+         intel: "595a0446639b2f379d88687e554b0fa6b6bab3112ddbd2e3cb33711796fb152f"
 
   # through catzoid.com's counted redirect (Catzoid admin → Downloads → Homebrew): it answers with a 302 to this
   # version's DMG on the GitHub release, and Homebrew checks the sha256 above on what it gets
