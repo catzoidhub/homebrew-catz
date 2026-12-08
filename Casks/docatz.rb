@@ -4,9 +4,9 @@ cask "docatz" do
   arch arm: "arm64", intel: "x64"
 
   # filled in by scripts/bump.sh from the release on GitHub (Apple silicon and Intel DMGs)
-  version "1.2.39"
-  sha256 arm:   "5d2ae2cbb6ead5a73c269a2333a67fd439bffcb20191bd5b00b0cc38864adaa1",
-         intel: "66ab3da6fdf81f0989ae5d99b1b8a801e24d0535117b1ee605fadc8937d1f497"
+  version "1.2.40"
+  sha256 arm:   "bb230810ddc5d88d2bf27a065dbc202c52952c259a5c694f0f785a42e2b935aa",
+         intel: "363880b1018d3b60ebcafb3543f4cdcadf7bb3cd507bb44eb7ab70bf7a65f382"
 
   # through catzoid.com's counted redirect (Catzoid admin → Downloads → Homebrew): it answers with a 302 to this
   # version's DMG on the GitHub release, and Homebrew checks the sha256 above on what it gets
